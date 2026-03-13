@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "quickshop",
+  "version": "${version}",
+  "name": "quickshop",
+  "description": "箱子商店模组版",
+  "authors": [
+    "猫导CatirD"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "icon": "assets/quickshop/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "org.gsn.quickshop.fabric.QuickshopFabric"
+    ],
+    "client": [
+      "org.gsn.quickshop.fabric.client.QuickshopFabricClient"
+    ]
+  },
+  "mixins": [
+    "quickshop.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "architectury": ">=9.2.14",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
